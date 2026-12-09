@@ -992,7 +992,7 @@
     // 4 hand-crafted featured cards gets its own card automatically
     // (title, description, language, link) with the same drag-reveal
     // and a case-study popup. Nothing to edit when you push a new repo.
-    const FEATURED_REPOS = ["librarymanagement", "mern-student-app", "crud-auth-app", "operating-systems-programs"];
+    const FEATURED_REPOS = ["library-management-system", "mern-student-app", "crud-auth-app", "operating-systems-programs"];
     function buildDynamicCards(list) {
       if (!Array.isArray(list)) return;
       const grid = document.querySelector(".project-grid");
@@ -1107,11 +1107,11 @@
   const PROJECT_DETAILS = [
     {
       title: "Library Management",
-      tag: "01 / DESKTOP APPLICATION",
-      desc: "A Java desktop application built to manage books, users and everyday library operations — structured around the real issue, return and track workflows of a library desk.",
-      points: ["Issue, return and track books", "Structured around real library workflows", "Desktop UI built with Java Swing"],
-      tech: ["JAVA", "JAVA SWING", "DESKTOP"],
-      link: "https://github.com/Atharva2565-glitch/LibraryManagement",
+      tag: "01 / CONSOLE APPLICATION",
+      desc: "A Java console application built to manage books, users and everyday library operations — structured around the real issue, return and track workflows of a library desk.",
+      points: ["Issue, return and track books", "Structured around real library workflows", "Login, search by name/author/language & late-fine calculation"],
+      tech: ["JAVA", "CONSOLE", "FILE I/O"],
+      link: "https://github.com/Atharva2565-glitch/library-management-system",
     },
     {
       title: "MERN Student App",

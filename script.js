@@ -992,7 +992,7 @@
     // 4 hand-crafted featured cards gets its own card automatically
     // (title, description, language, link) with the same drag-reveal
     // and a case-study popup. Nothing to edit when you push a new repo.
-    const FEATURED_REPOS = ["library-management-system", "mern-student-app", "crud-auth-app", "operating-systems-in-c"];
+    const FEATURED_REPOS = ["library-management-system", "mern-student-app", "crud-auth-app", "operating-systems-in-c", "code-with-atharva-portfolio", "atharva2565-glitch"];
     function buildDynamicCards(list) {
       if (!Array.isArray(list)) return;
       const grid = document.querySelector(".project-grid");

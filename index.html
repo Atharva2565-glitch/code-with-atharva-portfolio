@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070707">
+  <meta name="description" content="Atharva Suryawanshi — BCA student, Python developer, AI/ML enthusiast and full-stack developer.">
+  <title>Atharva Suryawanshi — Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Atharva Suryawanshi — Code With Atharva">
+  <meta property="og:description" content="Software developer & AI/ML explorer. Work that ships: Java apps, MERN full-stack projects and systems programming.">
+  <meta property="og:image" content="assets/portrait.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Atharva Suryawanshi — Code With Atharva">
+  <meta name="twitter:description" content="Software developer & AI/ML explorer. Work that ships.">
+  <meta name="twitter:image" content="assets/portrait.jpg">
+  <link rel="preload" as="image" href="assets/portrait.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=21">
+</head>
+<body>
+  <!-- ============ BOOT LOADER (matches reference video) ============ -->
+  <div class="preloader" id="preloader" aria-label="Loading portfolio">
+    <div class="preloader-centre">
+      <div class="boot-ring" aria-hidden="true">
+        <i style="--a:0deg"></i><i style="--a:30deg"></i><i style="--a:60deg"></i><i style="--a:90deg"></i>
+        <i style="--a:120deg"></i><i style="--a:150deg"></i><i style="--a:180deg"></i><i style="--a:210deg"></i>
+        <i style="--a:240deg"></i><i style="--a:270deg"></i><i style="--a:300deg"></i><i style="--a:330deg"></i>
+        <span class="boot-core"></span>
+      </div>
+      <p class="boot-text mono">BOOTING AGENTS <b id="bootCount">00/12</b></p>
+    </div>
+    <div class="preloader-bar mono">
+      <span class="boot-logo">A</span>
+      <span>© <span id="bootYear">2026</span> ATHARVA SURYAWANSHI</span>
+      <span class="boot-right">BUILT WITH CURIOSITY</span>
+    </div>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="edge-line" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Colourful agent cursors: arrow + label pill. They glide neatly
+       from point to point, click (ripple) when they arrive, pause,
+       then move on. Toggle with the AGENTS widget below. -->
+  <div class="agents-layer" id="agentsLayer" aria-hidden="true">
+    <span class="agent-cursor" style="--c:#37d99a;--x:12%;--y:22%"><svg class="cursor-arrow" viewBox="0 0 24 24"><path d="M4 3 L4 19 L8.5 15.5 L11 21 L13.4 20 L11 14.5 L17 14.5 Z" fill="#fff" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="cursor-label">Reviewing</span><span class="cursor-ripple"></span></span>
+    <span class="agent-cursor" style="--c:#ffb020;--x:46%;--y:14%"><svg class="cursor-arrow" viewBox="0 0 24 24"><path d="M4 3 L4 19 L8.5 15.5 L11 21 L13.4 20 L11 14.5 L17 14.5 Z" fill="#fff" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="cursor-label">Layout</span><span class="cursor-ripple"></span></span>
+    <span class="agent-cursor" style="--c:#ff6b9d;--x:70%;--y:30%"><svg class="cursor-arrow" viewBox="0 0 24 24"><path d="M4 3 L4 19 L8.5 15.5 L11 21 L13.4 20 L11 14.5 L17 14.5 Z" fill="#fff" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="cursor-label">Typing</span><span class="cursor-ripple"></span></span>
+    <span class="agent-cursor" style="--c:#4cc9f0;--x:86%;--y:52%"><svg class="cursor-arrow" viewBox="0 0 24 24"><path d="M4 3 L4 19 L8.5 15.5 L11 21 L13.4 20 L11 14.5 L17 14.5 Z" fill="#fff" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="cursor-label">Debugging</span><span class="cursor-ripple"></span></span>
+    <span class="agent-cursor" style="--c:#b388ff;--x:78%;--y:68%"><svg class="cursor-arrow" viewBox="0 0 24 24"><path d="M4 3 L4 19 L8.5 15.5 L11 21 L13.4 20 L11 14.5 L17 14.5 Z" fill="#fff" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="cursor-label">Testing</span><span class="cursor-ripple"></span></span>
+    <span class="agent-cursor" style="--c:#f04b22;--x:58%;--y:80%"><svg class="cursor-arrow" viewBox="0 0 24 24"><path d="M4 3 L4 19 L8.5 15.5 L11 21 L13.4 20 L11 14.5 L17 14.5 Z" fill="#fff" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="cursor-label">Shipping</span><span class="cursor-ripple"></span></span>
+    <span class="agent-cursor" style="--c:#37d99a;--x:30%;--y:74%"><svg class="cursor-arrow" viewBox="0 0 24 24"><path d="M4 3 L4 19 L8.5 15.5 L11 21 L13.4 20 L11 14.5 L17 14.5 Z" fill="#fff" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="cursor-label">Building</span><span class="cursor-ripple"></span></span>
+    <span class="agent-cursor" style="--c:#4cc9f0;--x:6%;--y:52%"><svg class="cursor-arrow" viewBox="0 0 24 24"><path d="M4 3 L4 19 L8.5 15.5 L11 21 L13.4 20 L11 14.5 L17 14.5 Z" fill="#fff" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="cursor-label">Learning</span><span class="cursor-ripple"></span></span>
+    <span class="agent-cursor" style="--c:#ffb020;--x:22%;--y:38%"><svg class="cursor-arrow" viewBox="0 0 24 24"><path d="M4 3 L4 19 L8.5 15.5 L11 21 L13.4 20 L11 14.5 L17 14.5 Z" fill="#fff" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="cursor-label">Deploying</span><span class="cursor-ripple"></span></span>
+    <span class="agent-cursor" style="--c:#ff6b9d;--x:92%;--y:16%"><svg class="cursor-arrow" viewBox="0 0 24 24"><path d="M4 3 L4 19 L8.5 15.5 L11 21 L13.4 20 L11 14.5 L17 14.5 Z" fill="#fff" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="cursor-label">Designing</span><span class="cursor-ripple"></span></span>
+  </div>
+
+  <!-- Selection box the lead agent draws around each revealed element -->
+  <div class="reveal-box" id="revealBox" aria-hidden="true">
+    <span class="reveal-tag mono" id="revealTag">AGENT</span>
+    <i class="handle h-tl"></i><i class="handle h-tr"></i><i class="handle h-bl"></i><i class="handle h-br"></i>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Atharva Suryawanshi — home">
+      <span class="brand-mark">A</span><span>ATHARVA<b>.</b></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="#home">Home</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="https://github.com/Atharva2565-glitch" target="_blank" rel="noreferrer">GitHub ↗</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <h1 class="hero-giant" aria-hidden="true">PORTFOLIO</h1>
+
+      <!-- Real portrait: assets/portrait.jpg (4:5 crop, compressed from the original
+           "Cinematic Tech Portrait with Orange Halo.png" kept in the project root) -->
+      <figure class="hero-portrait">
+        <img src="assets/portrait.jpg" alt="Atharva Suryawanshi — cinematic portrait with orange halo">
+      </figure>
+
+      <div class="hero-copy">
+        <p class="hero-hello hero-in">Hello, I'm</p>
+        <p class="hero-name hero-in">ATHARVA<br>SURYAWANSHI<span class="dot">.</span></p>
+        <p class="hero-role hero-in">SOFTWARE DEVELOPER<br>&amp; AI / ML EXPLORER</p>
+        <p class="hero-bio hero-in">I build web applications and Java projects that actually work — a BCA student in Sangli, learning by building, shipping, and exploring Python, AI/ML and full-stack development.</p>
+        <div class="hero-actions hero-in">
+          <a class="btn-primary" href="#work">VIEW WORK ↗</a>
+          <a class="btn-ghost" href="https://github.com/Atharva2565-glitch" target="_blank" rel="noreferrer">GITHUB</a>
+          <a class="btn-ghost" href="assets/resume.pdf" download>RESUME ↓</a>
+        </div>
+        <p class="hero-base mono hero-in">BASED IN SANGLI, INDIA · OPEN TO OPPORTUNITIES</p>
+      </div>
+
+      <div class="hero-stats" aria-label="Portfolio highlights">
+        <div class="hero-stat hero-in"><b class="gh-repos">04</b><span>PUBLIC<br>REPOSITORIES</span></div>
+        <div class="hero-stat hero-in"><b class="gh-stars">0</b><span>GITHUB<br>STARS ★</span></div>
+        <div class="hero-stat hero-in"><b>'26</b><span>PORTFOLIO<br>LIVE</span></div>
+      </div>
+
+      <a class="scroll-cue mono" href="#work">SCROLL <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="work section-pad" id="work">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow mono">SELECTED WORK</p>
+          <h2>WORK THAT<br><span>SHIPS.</span></h2>
+        </div>
+        <div class="head-side">
+          <p>A few things I've built while learning by doing — every project here went from an idea to working code on GitHub.</p>
+          <div class="head-stats">
+            <div><b class="gh-repos">04</b><span>PUBLIC REPOS</span></div>
+            <div><b>02</b><span>APP STYLES</span></div>
+            <div><b>100%</b><span>LEARN BY BUILDING</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card reveal">
+          <div class="project-visual visual-library" aria-hidden="true"><i></i><i></i><i></i><span>LIBRARY&nbsp;DB</span></div>
+          <div class="project-body">
+          <p class="project-num">01</p>
+          <h3>LIBRARY<br>MANAGEMENT</h3>
+          <p class="project-desc">A Java desktop application to manage books, users and everyday library operations.</p>
+          <ul>
+            <li>Issue, return and track books</li>
+            <li>Structured around real library workflows</li>
+            <li>Desktop UI built with Java Swing</li>
+          </ul>
+          <p class="project-tags mono"><span>JAVA</span><span>JAVA SWING</span><span>DESKTOP</span></p>
+          <a class="project-link mono" href="https://github.com/Atharva2565-glitch/LibraryManagement" target="_blank" rel="noreferrer">VIEW ON GITHUB ↗</a>
+          <button class="case-btn mono" type="button" data-project="0">CASE STUDY +</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual visual-mern" aria-hidden="true"><div class="mini-browser"><em>● ● ●</em><b>STUDENT PORTAL</b><span></span></div></div>
+          <div class="project-body">
+          <p class="project-num">02</p>
+          <h3>MERN<br>STUDENT APP</h3>
+          <p class="project-desc">A student-focused full-stack web application built with the MERN stack.</p>
+          <ul>
+            <li>Student portal views in React</li>
+            <li>API layer with Node.js + Express</li>
+            <li>Data stored in MongoDB</li>
+          </ul>
+          <p class="project-tags mono"><span>REACT</span><span>NODE.JS</span><span>EXPRESS</span><span>MONGODB</span></p>
+          <a class="project-link mono" href="https://github.com/Atharva2565-glitch/mern-student-app" target="_blank" rel="noreferrer">VIEW ON GITHUB ↗</a>
+          <button class="case-btn mono" type="button" data-project="1">CASE STUDY +</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual visual-crud" aria-hidden="true"><div class="mini-terminal"><p><b>const</b> user = login();</p><p class="dim">→ dashboard</p></div></div>
+          <div class="project-body">
+          <p class="project-num">03</p>
+          <h3>CRUD +<br>AUTHENTICATION</h3>
+          <p class="project-desc">A mini web project exploring data operations and a login-protected dashboard flow.</p>
+          <ul>
+            <li>Create, read, update and delete flow</li>
+            <li>Authentication logic in JavaScript</li>
+            <li>Dashboard shown only when signed in</li>
+          </ul>
+          <p class="project-tags mono"><span>JAVASCRIPT</span><span>CRUD</span><span>AUTH</span></p>
+          <a class="project-link mono" href="https://github.com/Atharva2565-glitch/practical-10-mini-project-crud-auth" target="_blank" rel="noreferrer">VIEW ON GITHUB ↗</a>
+          <button class="case-btn mono" type="button" data-project="2">CASE STUDY +</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual visual-os" aria-hidden="true"><span>FCFS</span><span>PAGING</span><span>RR</span></div>
+          <div class="project-body">
+          <p class="project-num">04</p>
+          <h3>OPERATING<br>SYSTEMS</h3>
+          <p class="project-desc">Programs and practice around core operating-system concepts, written in C.</p>
+          <ul>
+            <li>FCFS and round-robin scheduling</li>
+            <li>Memory paging practice</li>
+            <li>Concepts made concrete in code</li>
+          </ul>
+          <p class="project-tags mono"><span>C</span><span>SYSTEMS</span><span>PRACTICE</span></p>
+          <a class="project-link mono" href="https://github.com/Atharva2565-glitch/Operating-Systems-Programs" target="_blank" rel="noreferrer">VIEW ON GITHUB ↗</a>
+          <button class="case-btn mono" type="button" data-project="3">CASE STUDY +</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="all-projects reveal mono">MORE EXPERIMENTS IN PROGRESS — <a href="https://github.com/Atharva2565-glitch?tab=repositories" target="_blank" rel="noreferrer">EXPLORE ALL REPOSITORIES ↗</a></p>
+    </section>
+
+    <!-- ============ STACK MARQUEE + TRACK RECORD ============ -->
+    <section class="track section-pad" id="stack">
+      <div class="stack-marquee" aria-hidden="true">
+        <div class="stack-track">
+          <span>PYTHON</span><span>JAVA</span><span>JAVASCRIPT</span><span>REACT</span><span>NODE.JS</span><span>MONGODB</span><span>C</span><span>C++</span><span>GIT</span><span>GITHUB</span>
+          <span>PYTHON</span><span>JAVA</span><span>JAVASCRIPT</span><span>REACT</span><span>NODE.JS</span><span>MONGODB</span><span>C</span><span>C++</span><span>GIT</span><span>GITHUB</span>
+        </div>
+      </div>
+
+      <div class="track-grid">
+        <div class="reveal">
+          <p class="eyebrow mono">TRACK RECORD</p>
+          <h2 class="track-title">BUILT FAST.<br><span>SHIPPED REAL.</span></h2>
+          <p class="track-big"><span data-count="4">00</span><span class="dot">.</span></p>
+          <p class="track-sub">public projects on GitHub — and counting.</p>
+        </div>
+        <div class="track-rows reveal">
+          <div class="track-row">
+            <div><h3>Learn the logic.</h3><p>Programming fundamentals, problem solving, C, C++ and Java.</p></div>
+            <b class="track-when">FOUNDATIONS</b>
+          </div>
+          <div class="track-row">
+            <div><h3>Make it real.</h3><p>Java applications, web apps and learning proper Git workflows.</p></div>
+            <b class="track-when">BUILDING</b>
+          </div>
+          <div class="track-row">
+            <div><h3>Explore intelligence.</h3><p>Going deeper into Python, machine learning and useful AI-powered applications.</p></div>
+            <b class="track-when">NEXT ↗</b>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about section-pad" id="about">
+      <div class="reveal">
+        <p class="eyebrow mono">ABOUT</p>
+        <h2 class="big-title">NOT JUST CODE.<br><span>CODE THAT SHIPS.</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p>I'm <strong>Atharva Suryawanshi</strong> — a BCA student in Sangli who loves exploring how technology works and building things with it.</p>
+          <p>From Java applications to full-stack web projects, I'm learning by creating. Right now I'm especially curious about Python, AI/ML and full-stack development — and every project here is a step in that direction.</p>
+
+          <h3 class="mini-head mono">EDUCATION &amp; SKILLS</h3>
+          <div class="skills-list">
+            <div class="skills-row"><span>BCA — Computer Applications</span><b>Sangli, India</b></div>
+            <div class="skills-row"><span>Languages</span><b>Python · Java · C · C++ · JavaScript</b></div>
+            <div class="skills-row"><span>Frontend</span><b>HTML · CSS · React</b></div>
+            <div class="skills-row"><span>Backend &amp; Data</span><b>Node.js · Express · MongoDB</b></div>
+            <div class="skills-row"><span>Tools</span><b>Git · GitHub · VS Code · Linux</b></div>
+            <div class="skills-row"><span>Exploring</span><b>AI / ML · NumPy · Data Science</b></div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <ol class="principles">
+            <li><b>01</b><div><h3>Break it to understand it.</h3><p>Under the hood first — logic, systems, fundamentals.</p></div></li>
+            <li><b>02</b><div><h3>Build small, ship often.</h3><p>Working software over perfect plans, every time.</p></div></li>
+            <li><b>03</b><div><h3>Learn in public.</h3><p>Code on GitHub, progress you can actually see.</p></div></li>
+            <li><b>04</b><div><h3>Keep practicing.</h3><p>Curiosity first. Finished projects second. Repeat.</p></div></li>
+          </ol>
+          <blockquote class="quote-card">
+            <p>“BUILD IT. BREAK IT.<br>LEARN FROM IT.<br>SHIP IT BETTER.”</p>
+            <cite class="mono">— ATHARVA</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact section-pad" id="contact">
+      <p class="eyebrow mono reveal">CONTACT</p>
+      <div class="contact-grid">
+        <div class="reveal">
+          <h2 class="big-title">LET'S WORK<br><span>TOGETHER.</span></h2>
+          <p class="contact-note">Have a project, an opportunity, or just want to talk tech? Say hello.</p>
+          <a class="btn-primary" href="mailto:suryawanshiatharva623@gmail.com">SAY HELLO ↗</a>
+          <form class="contact-form" id="contactForm" novalidate>
+            <label class="mono" for="cfName">YOUR NAME</label>
+            <input id="cfName" name="name" type="text" placeholder="Jane Recruiter" required>
+            <label class="mono" for="cfEmail">YOUR EMAIL</label>
+            <input id="cfEmail" name="email" type="email" placeholder="jane@company.com" required>
+            <label class="mono" for="cfMsg">MESSAGE</label>
+            <textarea id="cfMsg" name="message" rows="4" placeholder="Hi Atharva, I have an opportunity…" required></textarea>
+            <button class="btn-primary" type="submit">SEND MESSAGE ↗</button>
+            <p class="form-note mono" id="formNote" role="status"></p>
+          </form>
+        </div>
+        <div class="contact-side reveal">
+          <p class="ship-it">SHIP IT<br><span>FOR REAL.</span></p>
+          <ul class="contact-links">
+            <li><span class="mono">EMAIL</span><a href="mailto:suryawanshiatharva623@gmail.com">suryawanshiatharva623@gmail.com ↗</a></li>
+            <li><span class="mono">GITHUB</span><a href="https://github.com/Atharva2565-glitch" target="_blank" rel="noreferrer">Atharva2565-glitch ↗</a></li>
+            <li><span class="mono">LINKEDIN</span><a href="https://www.linkedin.com/in/atharva-suryawanshi-081b632b9" target="_blank" rel="noreferrer">atharva-suryawanshi-081b632b9 ↗</a></li>
+            <li><span class="mono">INSTAGRAM</span><a href="https://www.instagram.com/atharva__2565/" target="_blank" rel="noreferrer">atharva__2565 ↗</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section-pad">
+    <span class="mono">© <span id="year"></span> ATHARVA SURYAWANSHI</span>
+    <span class="mono footer-mid">DESIGNED &amp; BUILT WITH CURIOSITY</span>
+    <a class="mono back-top" href="#home">BACK TO TOP ↑</a>
+  </footer>
+
+  <!-- Agents widget (bottom-centre, like the reference video) -->
+  <div class="agents-widget mono" id="agentsWidget">
+    <span class="agents-live"><i></i><span id="agentCount">12</span> AGENTS LIVE</span>
+    <span class="agents-divider" aria-hidden="true"></span>
+    <span class="agents-state" id="agentsState">⏻ AGENTS ON</span>
+    <button class="agents-toggle" id="agentsToggle" aria-pressed="true" aria-label="Toggle floating agents">ON</button>
+  </div>
+
+  <!-- ============ PROJECT CASE-STUDY MODAL ============ -->
+  <div class="modal-overlay" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close case study">×</button>
+      <div class="modal-visual" id="modalVisual"></div>
+      <div class="modal-body">
+        <p class="eyebrow mono" id="modalTag">CASE STUDY</p>
+        <h3 id="modalTitle">Project</h3>
+        <p id="modalDesc"></p>
+        <ul id="modalPoints"></ul>
+        <p class="project-tags mono" id="modalTags"></p>
+        <a class="btn-primary" id="modalLink" href="#" target="_blank" rel="noreferrer">VIEW ON GITHUB ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js?v=21"></script>
+</body>
+</html>

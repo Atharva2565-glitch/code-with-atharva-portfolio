@@ -992,7 +992,7 @@
     // 4 hand-crafted featured cards gets its own card automatically
     // (title, description, language, link) with the same drag-reveal
     // and a case-study popup. Nothing to edit when you push a new repo.
-    const FEATURED_REPOS = ["librarymanagement", "mern-student-app", "practical-10-mini-project-crud-auth", "operating-systems-programs"];
+    const FEATURED_REPOS = ["librarymanagement", "mern-student-app", "crud-auth-app", "operating-systems-programs"];
     function buildDynamicCards(list) {
       if (!Array.isArray(list)) return;
       const grid = document.querySelector(".project-grid");
@@ -1127,7 +1127,7 @@
       desc: "A mini web project exploring how data operations and authentication fit together — every create/read/update/delete flow sits behind a signed-in dashboard.",
       points: ["Create, read, update and delete flow", "Authentication logic in JavaScript", "Dashboard shown only when signed in"],
       tech: ["JAVASCRIPT", "CRUD", "AUTH"],
-      link: "https://github.com/Atharva2565-glitch/practical-10-mini-project-crud-auth",
+      link: "https://github.com/Atharva2565-glitch/crud-auth-app",
     },
     {
       title: "Operating Systems",

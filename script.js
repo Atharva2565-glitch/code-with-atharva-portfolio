@@ -1117,7 +1117,7 @@
       title: "MERN Student App",
       tag: "02 / FULL-STACK APPLICATION",
       desc: "A student-focused web application built with the MERN stack — React on the front, an Express API in the middle, and MongoDB storing the records.",
-      points: ["Student portal views in React", "API layer with Node.js + Express", "Data stored in MongoDB"],
+      points: ["Full CRUD — add, edit & delete students in React", "API layer with Node.js + Express", "Data stored in MongoDB (Mongoose)"],
       tech: ["REACT", "NODE.JS", "EXPRESS", "MONGODB"],
       link: "https://github.com/Atharva2565-glitch/mern-student-app",
     },

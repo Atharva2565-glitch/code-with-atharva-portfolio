@@ -992,7 +992,7 @@
     // 4 hand-crafted featured cards gets its own card automatically
     // (title, description, language, link) with the same drag-reveal
     // and a case-study popup. Nothing to edit when you push a new repo.
-    const FEATURED_REPOS = ["library-management-system", "mern-student-app", "crud-auth-app", "operating-systems-programs"];
+    const FEATURED_REPOS = ["library-management-system", "mern-student-app", "crud-auth-app", "operating-systems-in-c"];
     function buildDynamicCards(list) {
       if (!Array.isArray(list)) return;
       const grid = document.querySelector(".project-grid");
@@ -1131,11 +1131,11 @@
     },
     {
       title: "Operating Systems",
-      tag: "04 / PROGRAMMING PRACTICE",
-      desc: "Programming practice around core operating-system concepts, written in C — scheduling and memory algorithms implemented from scratch to make the theory concrete.",
-      points: ["FCFS and round-robin scheduling", "Memory paging practice", "Concepts made concrete in code"],
-      tech: ["C", "SYSTEMS", "PRACTICE"],
-      link: "https://github.com/Atharva2565-glitch/Operating-Systems-Programs",
+      tag: "04 / OPERATING SYSTEMS LAB",
+      desc: "A growing lab of classic operating-system programs in C — scheduling, memory allocation, page replacement, deadlock handling, synchronization and disk scheduling, each implemented from scratch to make the theory concrete.",
+      points: ["CPU scheduling: FCFS, SJF, SRTF, Round Robin, Priority & HRRN", "Memory: first/best/worst fit + FIFO, LRU & Optimal paging", "Banker's algorithm, producer-consumer & disk scheduling (FCFS/SCAN/C-SCAN)"],
+      tech: ["C", "SCHEDULING", "MEMORY"],
+      link: "https://github.com/Atharva2565-glitch/operating-systems-in-c",
     },
   ];
   const modal = document.getElementById("projectModal");

@@ -29,6 +29,7 @@ A responsive, animated, dark editorial-style developer portfolio built with plai
 ## Current profile links
 
 - GitHub: https://github.com/Atharva2565-glitch
+- Live site: https://atharva2565-glitch.github.io/code-with-atharva-portfolio/
 
 ---
 

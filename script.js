@@ -1212,6 +1212,12 @@
         desc: "A personal-finance dashboard — add income and expenses, set category budgets, and watch monthly charts. Load the demo data and it instantly looks alive.",
         hint: "PRESS “LOAD DEMO DATA”, THEN SWITCH MONTHS OR SET A BUDGET.",
       },
+      habit: {
+        title: "Habit + Focus Tracker", icon: "\u{1F331}",
+        url: "https://atharva2565-glitch.github.io/habit-focus-tracker/",
+        desc: "Build daily habits with streaks and a GitHub-style activity heatmap, then focus with the built-in Pomodoro timer that logs your sessions.",
+        hint: "LOAD DEMO DATA, CHECK OFF TODAY'S HABITS, THEN START A FOCUS SESSION.",
+      },
       tictactoe: {
         title: "Tic Tac Toe", icon: "\u274C",
         url: "https://atharva2565-glitch.github.io/Tic-Tac-Toe-Game/",

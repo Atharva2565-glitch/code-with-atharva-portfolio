@@ -1218,6 +1218,12 @@
         desc: "Build daily habits with streaks and a GitHub-style activity heatmap, then focus with the built-in Pomodoro timer that logs your sessions.",
         hint: "LOAD DEMO DATA, CHECK OFF TODAY'S HABITS, THEN START A FOCUS SESSION.",
       },
+      vault: {
+        title: "Secure Notes Vault", icon: "\u{1F510}",
+        url: "https://atharva2565-glitch.github.io/secure-notes-vault/",
+        desc: "Private notes with real AES-256-GCM encryption in your browser — set a master password, and nothing readable is ever stored.",
+        hint: "CREATE A VAULT PASSWORD, ADD A NOTE, LOCK IT, UNLOCK IT AGAIN.",
+      },
       tictactoe: {
         title: "Tic Tac Toe", icon: "\u274C",
         url: "https://atharva2565-glitch.github.io/Tic-Tac-Toe-Game/",

@@ -1206,6 +1206,12 @@
         desc: "My first AI/ML project: add a student's study habits and the trained model instantly predicts their marks — with a grade, a tip, and a per-feature breakdown.",
         hint: "MOVE THE SLIDERS, OR TAP A PRESET, THEN PRESS PREDICT MARKS.",
       },
+      expense: {
+        title: "Expense Tracker", icon: "\u{1F4B0}",
+        url: "https://atharva2565-glitch.github.io/expense-tracker/",
+        desc: "A personal-finance dashboard — add income and expenses, set category budgets, and watch monthly charts. Load the demo data and it instantly looks alive.",
+        hint: "PRESS “LOAD DEMO DATA”, THEN SWITCH MONTHS OR SET A BUDGET.",
+      },
       tictactoe: {
         title: "Tic Tac Toe", icon: "\u274C",
         url: "https://atharva2565-glitch.github.io/Tic-Tac-Toe-Game/",

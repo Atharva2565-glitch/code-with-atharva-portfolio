@@ -1227,7 +1227,7 @@
       stadium: {
         title: "Atharva Arena — Seat Booking", icon: "\u{1F3DF}",
         url: "https://atharva2565-glitch.github.io/stadium-ticket-booking/",
-        desc: "The future of ticketing, in your browser: click a stand section, fly into its seat map, preview the view from your exact seat, and check out with QR tickets.",
+        desc: "The future of ticketing, in 3D: orbit 12 Indian cricket stadiums, click a stand to fly into it, preview the view from your exact seat, and check out with QR tickets.",
         hint: "CLICK A STAND SECTION, PICK SEATS, THEN CHECK OUT.",
       },
       tictactoe: {

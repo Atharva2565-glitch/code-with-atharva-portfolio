@@ -565,6 +565,16 @@ body.agents-off .agents-toggle{background:#2c2c2c;color:#9a958c}
 .ml-bars i:nth-child(4){height:68px}
 .visual-mathlab{background:radial-gradient(circle at 60% 38%,#402015,#120d0b 72%)}
 .math-symbols{font-family:var(--display);font-size:52px;color:rgba(255,154,92,.9);letter-spacing:.06em}
+.visual-expense{background:radial-gradient(circle at 55% 40%,#134e3a,#0a1510 72%)}
+.expense-bars{display:flex;align-items:flex-end;gap:8px;height:96px}
+.expense-bars i{display:block;width:20px;border-radius:4px 4px 0 0;background:#059669}
+.expense-bars i:nth-child(1){height:52px}
+.expense-bars i:nth-child(2){height:30px;background:#e11d48}
+.expense-bars i:nth-child(3){height:66px}
+.expense-bars i:nth-child(4){height:42px;background:#e11d48}
+.expense-bars i:nth-child(5){height:92px}
+.expense-bars i:nth-child(6){height:58px;background:#e11d48}
+.visual-expense .visual-tag{color:#6ee7b7}
 .visual-tag{position:absolute;right:14px;bottom:10px;font-family:var(--mono);font-size:8px;letter-spacing:.14em}
 .visual-snake .visual-tag{color:#a7f3d0}
 .visual-ml .visual-tag{color:#7dd3fc}

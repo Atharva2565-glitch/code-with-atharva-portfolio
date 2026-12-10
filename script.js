@@ -992,7 +992,7 @@
     // 4 hand-crafted featured cards gets its own card automatically
     // (title, description, language, link) with the same drag-reveal
     // and a case-study popup. Nothing to edit when you push a new repo.
-    const FEATURED_REPOS = ["snake-game", "student-marks-predictor", "mern-student-app", "calculator", "code-with-atharva-portfolio", "atharva2565-glitch"];
+    const FEATURED_REPOS = ["snake-game", "student-marks-predictor", "mern-student-app", "expense-tracker", "code-with-atharva-portfolio", "atharva2565-glitch"];
     function buildDynamicCards(list) {
       if (!Array.isArray(list)) return;
       const grid = document.querySelector(".project-grid");
@@ -1130,12 +1130,12 @@
       link: "https://github.com/Atharva2565-glitch/mern-student-app",
     },
     {
-      title: "Math Lab",
-      tag: "04 / SCIENTIFIC CALCULATOR SUITE",
-      desc: "Rebuilt from a basic eval() calculator into Atharva's Math Lab: a safe-parser scientific calculator, a function grapher, a unit converter and EMI/GST/SIP finance tools — all in one page. Try it in the Play section above.",
-      points: ["Tokenizer + shunting-yard parser — correct precedence, no eval", "Graph f(x), convert units, and run EMI/GST/discount/SIP calculations", "Persistent history tape, memory keys and full keyboard support"],
-      tech: ["JAVASCRIPT", "SCIENTIFIC", "GRAPHER", "FINANCE"],
-      link: "https://github.com/Atharva2565-glitch/Calculator",
+      title: "Expense Tracker",
+      tag: "04 / PERSONAL FINANCE APP",
+      desc: "A money dashboard that lives entirely in your browser: track income and expenses, set monthly and per-category budgets, and watch six months of trends. Try it in the Play section above.",
+      points: ["Income/expense CRUD with categories, payment methods and notes", "Hand-built canvas charts — income vs expenses bars and a spending donut", "Budgets with progress bars, month/type/search filters and CSV export"],
+      tech: ["JAVASCRIPT", "FINANCE", "CANVAS CHARTS", "LOCALSTORAGE"],
+      link: "https://github.com/Atharva2565-glitch/expense-tracker",
     },
   ];
   const modal = document.getElementById("projectModal");

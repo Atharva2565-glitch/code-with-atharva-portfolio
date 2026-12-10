@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=27">
+  <link rel="stylesheet" href="style.css?v=28">
 </head>
 <body>
   <!-- ============ BOOT LOADER (matches reference video) ============ -->
@@ -108,7 +108,7 @@
       </div>
 
       <div class="hero-stats" aria-label="Portfolio highlights">
-        <div class="hero-stat hero-in"><b class="gh-repos">04</b><span>PUBLIC<br>REPOSITORIES</span></div>
+        <div class="hero-stat hero-in"><b class="gh-repos">15</b><span>PUBLIC<br>REPOSITORIES</span></div>
         <div class="hero-stat hero-in"><b class="gh-stars">0</b><span>GITHUB<br>STARS ★</span></div>
         <div class="hero-stat hero-in"><b>'26</b><span>PORTFOLIO<br>LIVE</span></div>
       </div>
@@ -126,8 +126,8 @@
         <div class="head-side">
           <p>A few things I've built while learning by doing — every project here went from an idea to working code on GitHub.</p>
           <div class="head-stats">
-            <div><b class="gh-repos">04</b><span>PUBLIC REPOS</span></div>
-            <div><b>02</b><span>APP STYLES</span></div>
+            <div><b class="gh-repos">15</b><span>PUBLIC REPOS</span></div>
+            <div><b>108</b><span>DSA PROBLEMS</span></div>
             <div><b>100%</b><span>LEARN BY BUILDING</span></div>
           </div>
         </div>
@@ -135,69 +135,69 @@
 
       <div class="project-grid">
         <article class="project-card reveal">
-          <div class="project-visual visual-library" aria-hidden="true"><i></i><i></i><i></i><span>LIBRARY&nbsp;DB</span></div>
+          <div class="project-visual visual-snake" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b class="snake-apple"></b><span class="visual-tag">LEVEL&nbsp;2&nbsp;·&nbsp;+50&nbsp;GOLDEN</span></div>
           <div class="project-body">
           <p class="project-num">01</p>
-          <h3>LIBRARY<br>MANAGEMENT</h3>
-          <p class="project-desc">A Java console application to manage books, users and everyday library operations.</p>
+          <h3>SNAKE<br>QUEST</h3>
+          <p class="project-desc">A polished browser snake game — eat apples, chase golden bonus food, and climb levels that keep getting faster.</p>
           <ul>
-            <li>Issue, return and track books</li>
-            <li>Structured around real library workflows</li>
-            <li>Login, search by name/author/language &amp; late-fine calculation</li>
+            <li>Levels speed up every 5 apples, golden +50 bonus food</li>
+            <li>Persistent top-10 leaderboard across visits</li>
+            <li>Keyboard, swipe and D-pad controls with sound effects</li>
           </ul>
-          <p class="project-tags mono"><span>JAVA</span><span>CONSOLE</span><span>FILE I/O</span></p>
-          <a class="project-link mono" href="https://github.com/Atharva2565-glitch/library-management-system" target="_blank" rel="noreferrer">VIEW ON GITHUB ↗</a>
+          <p class="project-tags mono"><span>JAVASCRIPT</span><span>CANVAS</span><span>GAME</span><span>LOCALSTORAGE</span></p>
+          <a class="project-link mono" href="https://github.com/Atharva2565-glitch/snake-game" target="_blank" rel="noreferrer">VIEW ON GITHUB ↗</a>
           <button class="case-btn mono" type="button" data-project="0">CASE STUDY +</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual visual-ml" aria-hidden="true"><span class="ml-bars"><i></i><i></i><i></i><i></i></span><span class="visual-tag">BEST R&sup2; 0.859</span></div>
+          <div class="project-body">
+          <p class="project-num">02</p>
+          <h3>MARKS<br>PREDICTOR</h3>
+          <p class="project-desc">My first AI/ML project (Python) — predicts student marks from study habits and compares four ML models honestly.</p>
+          <ul>
+            <li>Linear Regression vs Ridge vs Decision Tree vs Random Forest</li>
+            <li>Charts, metrics and feature importance exported</li>
+            <li>Live web demo runs the exact trained model in-browser</li>
+          </ul>
+          <p class="project-tags mono"><span>PYTHON</span><span>SCIKIT-LEARN</span><span>PANDAS</span><span>MATPLOTLIB</span></p>
+          <a class="project-link mono" href="https://github.com/Atharva2565-glitch/student-marks-predictor" target="_blank" rel="noreferrer">VIEW ON GITHUB ↗</a>
+          <button class="case-btn mono" type="button" data-project="1">CASE STUDY +</button>
           </div>
         </article>
 
         <article class="project-card reveal">
           <div class="project-visual visual-mern" aria-hidden="true"><div class="mini-browser"><em>● ● ●</em><b>STUDENT PORTAL</b><span></span></div></div>
           <div class="project-body">
-          <p class="project-num">02</p>
+          <p class="project-num">03</p>
           <h3>MERN<br>STUDENT APP</h3>
-          <p class="project-desc">A student-focused full-stack web application built with the MERN stack.</p>
+          <p class="project-desc">Full-stack student manager with a new dark dashboard — stats, search, filters and complete CRUD against MongoDB.</p>
           <ul>
-            <li>Full CRUD — add, edit &amp; delete students in React</li>
-            <li>API layer with Node.js + Express</li>
-            <li>Data stored in MongoDB</li>
+            <li>Add, edit &amp; delete students (React modal + Express API)</li>
+            <li>Live search, course filter, sort &amp; CSV export</li>
+            <li>Production-hardened: /health, env config, one-service deploy blueprint</li>
           </ul>
           <p class="project-tags mono"><span>REACT</span><span>NODE.JS</span><span>EXPRESS</span><span>MONGODB</span></p>
           <a class="project-link mono" href="https://github.com/Atharva2565-glitch/mern-student-app" target="_blank" rel="noreferrer">VIEW ON GITHUB ↗</a>
-          <button class="case-btn mono" type="button" data-project="1">CASE STUDY +</button>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-visual visual-crud" aria-hidden="true"><div class="mini-terminal"><p><b>const</b> user = login();</p><p class="dim">→ dashboard</p></div></div>
-          <div class="project-body">
-          <p class="project-num">03</p>
-          <h3>CRUD +<br>AUTHENTICATION</h3>
-          <p class="project-desc">A mini web project exploring data operations and a login-protected dashboard flow.</p>
-          <ul>
-            <li>Create, read, update and delete flow</li>
-            <li>Authentication logic in JavaScript</li>
-            <li>Dashboard shown only when signed in</li>
-          </ul>
-          <p class="project-tags mono"><span>JAVASCRIPT</span><span>CRUD</span><span>AUTH</span></p>
-          <a class="project-link mono" href="https://github.com/Atharva2565-glitch/crud-auth-app" target="_blank" rel="noreferrer">VIEW ON GITHUB ↗</a>
           <button class="case-btn mono" type="button" data-project="2">CASE STUDY +</button>
           </div>
         </article>
 
         <article class="project-card reveal">
-          <div class="project-visual visual-os" aria-hidden="true"><span>FCFS</span><span>PAGING</span><span>RR</span></div>
+          <div class="project-visual visual-mathlab" aria-hidden="true"><span class="math-symbols">&pi; &radic;x &nbsp;&Sigma;</span><span class="visual-tag">EMI &middot; GST &middot; SIP &middot; GRAPH</span></div>
           <div class="project-body">
           <p class="project-num">04</p>
-          <h3>OPERATING<br>SYSTEMS</h3>
-          <p class="project-desc">A growing C lab of classic operating-system programs — scheduling, memory, paging, deadlock and sync.</p>
+          <h3>MATH<br>LAB</h3>
+          <p class="project-desc">Not just a calculator — a scientific calculator plus function grapher, unit converter and EMI / GST / SIP finance tools.</p>
           <ul>
-            <li>CPU scheduling: FCFS, SJF, SRTF, Round Robin, Priority &amp; HRRN</li>
-            <li>Memory: first/best/worst fit + FIFO, LRU &amp; Optimal paging</li>
-            <li>Banker's algorithm, producer-consumer &amp; disk scheduling</li>
+            <li>Safe expression parser (no eval) with history tape &amp; memory</li>
+            <li>Graph any f(x), convert units, plan loans &amp; SIPs</li>
+            <li>Full keyboard support — playable above in the Play section</li>
           </ul>
-          <p class="project-tags mono"><span>C</span><span>SCHEDULING</span><span>MEMORY</span></p>
-          <a class="project-link mono" href="https://github.com/Atharva2565-glitch/operating-systems-in-c" target="_blank" rel="noreferrer">VIEW ON GITHUB ↗</a>
+          <p class="project-tags mono"><span>JAVASCRIPT</span><span>SCIENTIFIC</span><span>GRAPHER</span><span>FINANCE</span></p>
+          <a class="project-link mono" href="https://github.com/Atharva2565-glitch/Calculator" target="_blank" rel="noreferrer">VIEW ON GITHUB ↗</a>
           <button class="case-btn mono" type="button" data-project="3">CASE STUDY +</button>
           </div>
         </article>
@@ -269,7 +269,7 @@
         <div class="reveal">
           <p class="eyebrow mono">TRACK RECORD</p>
           <h2 class="track-title">BUILT FAST.<br><span>SHIPPED REAL.</span></h2>
-          <p class="track-big"><span data-count="4">00</span><span class="dot">.</span></p>
+          <p class="track-big"><span data-count="15">00</span><span class="dot">.</span></p>
           <p class="track-sub">public projects on GitHub — and counting.</p>
         </div>
         <div class="track-rows reveal">
@@ -389,6 +389,6 @@
     </div>
   </div>
 
-  <script src="script.js?v=27"></script>
+  <script src="script.js?v=28"></script>
 </body>
 </html>

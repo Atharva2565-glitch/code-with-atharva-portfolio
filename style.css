@@ -549,6 +549,26 @@ body.agents-off .agents-toggle{background:#2c2c2c;color:#9a958c}
 .mini-terminal .dim{color:#a7d88a;font-size:9px}
 .visual-os{background:radial-gradient(circle at 45% 45%,#342016,#0f0d0b 72%);gap:10px}
 .visual-os span{font-family:var(--mono);font-size:9px;letter-spacing:.1em;border:1px solid #6b4a35;color:#f0a37a;padding:9px 13px;border-radius:4px;background:rgba(240,75,34,.08)}
+.visual-snake{background:radial-gradient(circle at 65% 42%,#1d3a24,#0c120d 68%)}
+.visual-snake i{display:block;width:24px;height:24px;margin:0 3px;border-radius:7px;background:#e8641f;box-shadow:0 6px 14px rgba(0,0,0,.4)}
+.visual-snake i:nth-child(1){width:34px;height:34px;border-radius:10px;background:#ff7a45}
+.visual-snake i:nth-child(2){background:#f04b22}
+.visual-snake i:nth-child(4){opacity:.75}
+.visual-snake i:nth-child(5){opacity:.5}
+.snake-apple{position:absolute;right:16%;top:26%;width:17px;height:17px;border-radius:50%;background:#ffd166;box-shadow:0 0 14px rgba(255,209,102,.8)}
+.visual-ml{background:radial-gradient(circle at 42% 42%,#1d3557,#0b1220 70%)}
+.ml-bars{display:flex;align-items:flex-end;gap:12px;height:96px}
+.ml-bars i{display:block;width:34px;border-radius:4px 4px 0 0;background:linear-gradient(#22d3ee,#0e7490)}
+.ml-bars i:nth-child(1){height:54px}
+.ml-bars i:nth-child(2){height:58px}
+.ml-bars i:nth-child(3){height:92px;background:linear-gradient(#ff7a45,#f04b22)}
+.ml-bars i:nth-child(4){height:68px}
+.visual-mathlab{background:radial-gradient(circle at 60% 38%,#402015,#120d0b 72%)}
+.math-symbols{font-family:var(--display);font-size:52px;color:rgba(255,154,92,.9);letter-spacing:.06em}
+.visual-tag{position:absolute;right:14px;bottom:10px;font-family:var(--mono);font-size:8px;letter-spacing:.14em}
+.visual-snake .visual-tag{color:#a7f3d0}
+.visual-ml .visual-tag{color:#7dd3fc}
+.visual-mathlab .visual-tag{color:#fdba74}
 .visual-mono{font-family:var(--display);font-size:64px;color:rgba(255,255,255,.28);letter-spacing:.04em}
 .project-card:hover .project-visual>*{transform:translateY(-4px)}
 .project-visual>*{transition:transform .4s}

@@ -992,7 +992,7 @@
     // 4 hand-crafted featured cards gets its own card automatically
     // (title, description, language, link) with the same drag-reveal
     // and a case-study popup. Nothing to edit when you push a new repo.
-    const FEATURED_REPOS = ["library-management-system", "mern-student-app", "crud-auth-app", "operating-systems-in-c", "code-with-atharva-portfolio", "atharva2565-glitch"];
+    const FEATURED_REPOS = ["snake-game", "student-marks-predictor", "mern-student-app", "calculator", "code-with-atharva-portfolio", "atharva2565-glitch"];
     function buildDynamicCards(list) {
       if (!Array.isArray(list)) return;
       const grid = document.querySelector(".project-grid");
@@ -1106,36 +1106,36 @@
   /* ---------- project case-study modal ---------- */
   const PROJECT_DETAILS = [
     {
-      title: "Library Management",
-      tag: "01 / CONSOLE APPLICATION",
-      desc: "A Java console application built to manage books, users and everyday library operations — structured around the real issue, return and track workflows of a library desk.",
-      points: ["Issue, return and track books", "Structured around real library workflows", "Login, search by name/author/language & late-fine calculation"],
-      tech: ["JAVA", "CONSOLE", "FILE I/O"],
-      link: "https://github.com/Atharva2565-glitch/library-management-system",
+      title: "Snake Quest",
+      tag: "01 / BROWSER GAME",
+      desc: "A polished canvas snake game — eat apples, chase the time-limited golden bonus, and climb levels that speed up every five apples. Playable right here in the Play section above.",
+      points: ["Levels, golden +50 bonus food and a persistent top-10 leaderboard", "Chill/Classic/Turbo speeds, wall or wrap-around modes, sound effects", "Keyboard (arrows/WASD), swipe and on-screen D-pad controls"],
+      tech: ["JAVASCRIPT", "CANVAS", "GAME", "LOCALSTORAGE"],
+      link: "https://github.com/Atharva2565-glitch/snake-game",
+    },
+    {
+      title: "Marks Predictor",
+      tag: "02 / AI · ML PROJECT (PYTHON)",
+      desc: "My first machine-learning project: it predicts a student's final marks from study habits, honestly compares four regressors, and exports its charts and metrics — then runs the exact trained model in a live web demo.",
+      points: ["Linear Regression (R² 0.859) beats Ridge, Random Forest and Decision Tree", "Study hours and previous marks dominate feature importance", "Web demo runs the exported model weights in-browser, verified against Python"],
+      tech: ["PYTHON", "SCIKIT-LEARN", "PANDAS", "MATPLOTLIB"],
+      link: "https://github.com/Atharva2565-glitch/student-marks-predictor",
     },
     {
       title: "MERN Student App",
-      tag: "02 / FULL-STACK APPLICATION",
-      desc: "A student-focused web application built with the MERN stack — React on the front, an Express API in the middle, and MongoDB storing the records.",
-      points: ["Full CRUD — add, edit & delete students in React", "API layer with Node.js + Express", "Data stored in MongoDB (Mongoose)"],
+      tag: "03 / FULL-STACK APPLICATION",
+      desc: "A full-stack student manager: React dashboard on the front, Express API in the middle, MongoDB storing the records — rebuilt with stats cards, search/filter/sort, CSV export and a production deploy blueprint.",
+      points: ["Full CRUD — add, edit & delete students in React modals", "Dashboard stats, live search, course filter and CSV export", "Production server: /health endpoint, env-based config, one-service Render deploy"],
       tech: ["REACT", "NODE.JS", "EXPRESS", "MONGODB"],
       link: "https://github.com/Atharva2565-glitch/mern-student-app",
     },
     {
-      title: "CRUD + Authentication",
-      tag: "03 / WEB DEVELOPMENT",
-      desc: "A mini web project exploring how data operations and authentication fit together — every create/read/update/delete flow sits behind a signed-in dashboard.",
-      points: ["Create, read, update and delete flow", "Authentication logic in JavaScript", "Dashboard shown only when signed in"],
-      tech: ["JAVASCRIPT", "CRUD", "AUTH"],
-      link: "https://github.com/Atharva2565-glitch/crud-auth-app",
-    },
-    {
-      title: "Operating Systems",
-      tag: "04 / OPERATING SYSTEMS LAB",
-      desc: "A growing lab of classic operating-system programs in C — scheduling, memory allocation, page replacement, deadlock handling, synchronization and disk scheduling, each implemented from scratch to make the theory concrete.",
-      points: ["CPU scheduling: FCFS, SJF, SRTF, Round Robin, Priority & HRRN", "Memory: first/best/worst fit + FIFO, LRU & Optimal paging", "Banker's algorithm, producer-consumer & disk scheduling (FCFS/SCAN/C-SCAN)"],
-      tech: ["C", "SCHEDULING", "MEMORY"],
-      link: "https://github.com/Atharva2565-glitch/operating-systems-in-c",
+      title: "Math Lab",
+      tag: "04 / SCIENTIFIC CALCULATOR SUITE",
+      desc: "Rebuilt from a basic eval() calculator into Atharva's Math Lab: a safe-parser scientific calculator, a function grapher, a unit converter and EMI/GST/SIP finance tools — all in one page. Try it in the Play section above.",
+      points: ["Tokenizer + shunting-yard parser — correct precedence, no eval", "Graph f(x), convert units, and run EMI/GST/discount/SIP calculations", "Persistent history tape, memory keys and full keyboard support"],
+      tech: ["JAVASCRIPT", "SCIENTIFIC", "GRAPHER", "FINANCE"],
+      link: "https://github.com/Atharva2565-glitch/Calculator",
     },
   ];
   const modal = document.getElementById("projectModal");

@@ -1172,6 +1172,150 @@
   if (modal) modal.addEventListener("click", (e) => { if (e.target === modal) closeProject(); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeProject(); });
 
+  /* ---------- playable demos (Play section) ----------
+     Real live apps embedded via iframe. Nothing loads until the
+     visitor asks: the placeholder shows the selected demo, tabs
+     switch (and load immediately once one demo has been loaded),
+     OPEN FULL always works as the fallback, and the frame can go
+     fullscreen. The last chosen demo is remembered. */
+  (function initDemos() {
+    const frame = document.getElementById("demoFrame");
+    const iframe = document.getElementById("demoIframe");
+    const placeholder = document.getElementById("demoPlaceholder");
+    const loading = document.getElementById("demoLoading");
+    const loadingText = document.getElementById("demoLoadingText");
+    const tabs = Array.prototype.slice.call(document.querySelectorAll(".demo-tab"));
+    if (!frame || !iframe || !placeholder || !tabs.length) return;
+
+    const DEMOS = {
+      snake: {
+        title: "Snake Quest", icon: "\u{1F40D}",
+        url: "https://atharva2565-glitch.github.io/snake-game/",
+        desc: "The classic snake, upgraded — levels that speed up, golden bonus food, a leaderboard, and touch + keyboard controls.",
+        hint: "CLICK INSIDE THE GAME, THEN USE ARROW KEYS / WASD. SPACE = PAUSE.",
+      },
+      mathlab: {
+        title: "Math Lab", icon: "\u{1F9EE}",
+        url: "https://atharva2565-glitch.github.io/Calculator/",
+        desc: "Not just a calculator — a scientific calculator with history tape, a function grapher, a unit converter, and EMI / GST / SIP finance tools.",
+        hint: "TYPE ANYWHERE TO CALCULATE, OR TRY THE GRAPH & FINANCE TABS.",
+      },
+      marks: {
+        title: "Marks Predictor", icon: "\u{1F916}",
+        url: "https://atharva2565-glitch.github.io/student-marks-predictor/",
+        desc: "My first AI/ML project: add a student's study habits and the trained model instantly predicts their marks — with a grade, a tip, and a per-feature breakdown.",
+        hint: "MOVE THE SLIDERS, OR TAP A PRESET, THEN PRESS PREDICT MARKS.",
+      },
+      tictactoe: {
+        title: "Tic Tac Toe", icon: "\u274C",
+        url: "https://atharva2565-glitch.github.io/Tic-Tac-Toe-Game/",
+        desc: "Classic 2-player, vs AI at three difficulties (including unbeatable minimax), and the full-page Ultimate Tic Tac Toe mode.",
+        hint: "PICK A MODE, THEN JUST CLICK A SQUARE. KEYBOARD PLAY WORKS TOO.",
+      },
+      lightbill: {
+        title: "Light Bill Splitter", icon: "\u{1F4A1}",
+        url: "https://atharva2565-glitch.github.io/light-bill-splitter/",
+        desc: "A small real-world tool: split a household electricity bill fairly between roommates, with per-person usage and totals.",
+        hint: "ENTER THE BILLS AND UNITS, THEN SEE EVERYONE'S SHARE.",
+      },
+    };
+
+    const urlEl = document.getElementById("demoUrl");
+    const openFull = document.getElementById("demoOpenFull");
+    const iconEl = document.getElementById("demoIcon");
+    const titleEl = document.getElementById("demoTitle");
+    const descEl = document.getElementById("demoDesc");
+    const hintEl = document.getElementById("demoHint");
+    const loadBtn = document.getElementById("demoLoadBtn");
+
+    let current = "snake";
+    try {
+      const saved = window.localStorage.getItem("portfolioDemoV1");
+      if (saved && DEMOS[saved]) current = saved;
+    } catch (e) {}
+
+    let loadedOnce = false;
+    let loadTimer = null;
+
+    function selectDemo(key, loadNow) {
+      const demo = DEMOS[key];
+      if (!demo) return;
+      current = key;
+      tabs.forEach((tab) => {
+        const on = tab.dataset.demo === key;
+        tab.classList.toggle("active", on);
+        tab.setAttribute("aria-selected", String(on));
+      });
+      if (urlEl) urlEl.textContent = demo.url.replace(/^https?:\/\//, "");
+      if (openFull) openFull.href = demo.url;
+      if (iconEl) iconEl.textContent = demo.icon;
+      if (titleEl) titleEl.textContent = demo.title;
+      if (descEl) descEl.textContent = demo.desc;
+      if (hintEl) hintEl.textContent = demo.hint;
+      iframe.setAttribute("title", demo.title + " live demo");
+      try { window.localStorage.setItem("portfolioDemoV1", key); } catch (e) {}
+      if (loadNow || loadedOnce) loadDemo();
+      else {
+        placeholder.hidden = false;
+        iframe.hidden = true;
+        loading.hidden = true;
+      }
+    }
+
+    function loadDemo() {
+      const demo = DEMOS[current];
+      if (!demo) return;
+      loadedOnce = true;
+      placeholder.hidden = true;
+      iframe.hidden = false;
+      loading.hidden = false;
+      if (loadingText) loadingText.textContent = "LOADING LIVE DEMO…";
+      if (loadTimer) window.clearTimeout(loadTimer);
+      loadTimer = window.setTimeout(() => {
+        if (!loading.hidden && loadingText) {
+          loadingText.textContent = "STILL LOADING? USE “OPEN FULL” ABOVE ↗";
+        }
+      }, 12000);
+      const same = iframe.dataset.current === current && iframe.getAttribute("src") === demo.url;
+      if (!same) {
+        iframe.dataset.current = current;
+        iframe.setAttribute("src", demo.url);
+      } else {
+        // Reload the same demo (e.g. pressing its tab again).
+        iframe.setAttribute("src", "about:blank");
+        window.requestAnimationFrame(() => iframe.setAttribute("src", demo.url));
+      }
+    }
+
+    iframe.addEventListener("load", () => {
+      if (loadTimer) window.clearTimeout(loadTimer);
+      loading.hidden = true;
+    });
+
+    tabs.forEach((tab) => {
+      tab.addEventListener("click", () => selectDemo(tab.dataset.demo, true));
+    });
+    if (loadBtn) loadBtn.addEventListener("click", loadDemo);
+
+    const fsBtn = document.getElementById("demoFullscreen");
+    if (fsBtn) {
+      fsBtn.addEventListener("click", () => {
+        try {
+          if (document.fullscreenElement) document.exitFullscreen();
+          else if (frame.requestFullscreen) {
+            const p = frame.requestFullscreen();
+            if (p && p.catch) p.catch(() => {});
+          }
+        } catch (e) {}
+      });
+      document.addEventListener("fullscreenchange", () => {
+        fsBtn.textContent = document.fullscreenElement ? "✕ EXIT FULLSCREEN" : "⛶ FULLSCREEN";
+      });
+    }
+
+    selectDemo(current, false);
+  })();
+
   /* ---------- contact form -> prefilled email ---------- */
   const contactForm = document.getElementById("contactForm");
   if (contactForm) {

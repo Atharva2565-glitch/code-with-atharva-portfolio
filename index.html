@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=26">
+  <link rel="stylesheet" href="style.css?v=27">
 </head>
 <body>
   <!-- ============ BOOT LOADER (matches reference video) ============ -->
@@ -75,6 +75,7 @@
     <nav class="nav" id="nav" aria-label="Primary">
       <a href="#home">Home</a>
       <a href="#work">Work</a>
+      <a href="#play">Play</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -203,6 +204,56 @@
       </div>
 
       <p class="all-projects reveal mono">MORE EXPERIMENTS IN PROGRESS — <a href="https://github.com/Atharva2565-glitch?tab=repositories" target="_blank" rel="noreferrer">EXPLORE ALL REPOSITORIES ↗</a></p>
+    </section>
+
+    <!-- ============ PLAYABLE DEMOS ============ -->
+    <section class="play section-pad" id="play">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow mono">PLAYABLE DEMOS</p>
+          <h2>TRY THEM<br><span>LIVE.</span></h2>
+        </div>
+        <div class="head-side">
+          <p>Don't just read about the projects — play them. Every demo below is the real working app, running right here in this page. Pick one and jump in.</p>
+        </div>
+      </div>
+
+      <div class="demo-tabs reveal" role="tablist" aria-label="Choose a live demo">
+        <button class="demo-tab active" type="button" role="tab" aria-selected="true" data-demo="snake">&#128013; SNAKE QUEST</button>
+        <button class="demo-tab" type="button" role="tab" aria-selected="false" data-demo="mathlab">&#129520; MATH LAB</button>
+        <button class="demo-tab" type="button" role="tab" aria-selected="false" data-demo="marks">&#129302; MARKS PREDICTOR</button>
+        <button class="demo-tab" type="button" role="tab" aria-selected="false" data-demo="tictactoe">&#10060; TIC TAC TOE</button>
+        <button class="demo-tab" type="button" role="tab" aria-selected="false" data-demo="lightbill">&#128161; LIGHT BILL SPLITTER</button>
+      </div>
+
+      <div class="demo-frame" id="demoFrame">
+        <div class="demo-bar">
+          <span class="demo-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="demo-url mono" id="demoUrl">atharva2565-glitch.github.io/snake-game/</span>
+          <span class="demo-bar-actions">
+            <button class="demo-bar-btn mono" id="demoFullscreen" type="button" aria-label="View demo fullscreen">&#9354; FULLSCREEN</button>
+            <a class="demo-bar-btn mono" id="demoOpenFull" href="https://atharva2565-glitch.github.io/snake-game/" target="_blank" rel="noreferrer">OPEN FULL &#8599;</a>
+          </span>
+        </div>
+        <div class="demo-screen" id="demoScreen">
+          <iframe id="demoIframe" title="Snake Quest live demo" loading="lazy"
+                  sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-downloads allow-modals"
+                  referrerpolicy="no-referrer-when-downgrade" hidden></iframe>
+          <div class="demo-loading" id="demoLoading" hidden>
+            <span class="demo-spinner" aria-hidden="true"></span>
+            <p id="demoLoadingText">LOADING LIVE DEMO&hellip;</p>
+          </div>
+          <div class="demo-placeholder" id="demoPlaceholder">
+            <div class="demo-ph-icon" id="demoIcon" aria-hidden="true">&#128013;</div>
+            <h3 id="demoTitle">Snake Quest</h3>
+            <p id="demoDesc">The classic snake, upgraded — levels that speed up, golden bonus food, a leaderboard, and touch + keyboard controls.</p>
+            <button class="btn-primary" id="demoLoadBtn" type="button">&#9654; LOAD LIVE DEMO</button>
+            <p class="demo-hint mono" id="demoHint">CLICK INSIDE THE GAME, THEN USE ARROW KEYS / WASD. SPACE = PAUSE.</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="demo-note mono reveal">RUNS 100% IN YOUR BROWSER, STRAIGHT FROM THE LIVE REPOS &middot; IF A DEMO DOESN'T APPEAR ON YOUR NETWORK, USE &ldquo;OPEN FULL&rdquo; ABOVE</p>
     </section>
 
     <!-- ============ STACK MARQUEE + TRACK RECORD ============ -->
@@ -338,6 +389,6 @@
     </div>
   </div>
 
-  <script src="script.js?v=26"></script>
+  <script src="script.js?v=27"></script>
 </body>
 </html>

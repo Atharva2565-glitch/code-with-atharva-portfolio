@@ -1224,6 +1224,12 @@
         desc: "Private notes with real AES-256-GCM encryption in your browser — set a master password, and nothing readable is ever stored.",
         hint: "CREATE A VAULT PASSWORD, ADD A NOTE, LOCK IT, UNLOCK IT AGAIN.",
       },
+      stadium: {
+        title: "Atharva Arena — Seat Booking", icon: "\u{1F3DF}",
+        url: "https://atharva2565-glitch.github.io/stadium-ticket-booking/",
+        desc: "The future of ticketing, in your browser: click a stand section, fly into its seat map, preview the view from your exact seat, and check out with QR tickets.",
+        hint: "CLICK A STAND SECTION, PICK SEATS, THEN CHECK OUT.",
+      },
       tictactoe: {
         title: "Tic Tac Toe", icon: "\u274C",
         url: "https://atharva2565-glitch.github.io/Tic-Tac-Toe-Game/",

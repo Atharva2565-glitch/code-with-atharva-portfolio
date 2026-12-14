@@ -1266,6 +1266,12 @@
         desc: "Free BCA notes for C, Java, DBMS, OS, Networks and Python — searchable topics with code examples, favorites and reading progress. Try searching “factorial”.",
         hint: "SEARCH A KEYWORD, OPEN A TOPIC, MARK IT DONE.",
       },
+      chat: {
+        title: "Realtime Chat", icon: "\u{1F4AC}",
+        url: "https://realtime-chat-app-td7i.onrender.com/",
+        desc: "Full-stack realtime chat (React + Express + Socket.io + MongoDB): rooms, live typing indicators, online users, and persistent message history — deployed live on Render.",
+        hint: "PICK A NAME, JOIN #GENERAL, SEND A MESSAGE — OPEN IT IN TWO TABS TO SEE LIVE TYPING.",
+      },
       tictactoe: {
         title: "Tic Tac Toe", icon: "\u274C",
         url: "https://atharva2565-glitch.github.io/Tic-Tac-Toe-Game/",

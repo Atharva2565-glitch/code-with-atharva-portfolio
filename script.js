@@ -993,6 +993,10 @@
     // (title, description, language, link) with the same drag-reveal
     // and a case-study popup. Nothing to edit when you push a new repo.
     const FEATURED_REPOS = ["snake-game", "student-marks-predictor", "mern-student-app", "expense-tracker", "code-with-atharva-portfolio", "atharva2565-glitch"];
+    // Deployed full-stack repos get a LIVE DEMO link on their auto card + modal.
+    const LIVE_URLS = {
+      "crud-auth-app": "https://crud-auth-app.onrender.com",
+    };
     function buildDynamicCards(list) {
       if (!Array.isArray(list)) return;
       const grid = document.querySelector(".project-grid");
@@ -1012,6 +1016,7 @@
         const desc = (repo.description && String(repo.description).trim()) ||
           "A project from my GitHub — open the repo to explore the code.";
         const lang = repo.language ? String(repo.language) : "GitHub";
+        const liveUrl = LIVE_URLS[String(repo.name).toLowerCase()] || null;
         const card = document.createElement("article");
         card.className = "project-card reveal auto-card";
         card.dataset.repo = repo.name;
@@ -1046,6 +1051,15 @@
         link.target = "_blank";
         link.rel = "noreferrer";
         link.textContent = "VIEW ON GITHUB ↗";
+        let liveLink = null;
+        if (liveUrl) {
+          liveLink = document.createElement("a");
+          liveLink.className = "project-link mono live-link";
+          liveLink.href = liveUrl;
+          liveLink.target = "_blank";
+          liveLink.rel = "noreferrer";
+          liveLink.textContent = "● LIVE DEMO ↗";
+        }
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "case-btn mono";
@@ -1058,10 +1072,13 @@
           points: [desc, "Source code, README and commit history are in the linked repository."],
           tech: [lang.toUpperCase()],
           link: repo.html_url,
+          liveUrl: liveUrl || undefined,
         });
         btn.addEventListener("click", () => openProject(detailsIdx));
         body.appendChild(numEl); body.appendChild(h); body.appendChild(p);
-        body.appendChild(tags); body.appendChild(link); body.appendChild(btn);
+        body.appendChild(tags);
+        if (liveLink) body.appendChild(liveLink);
+        body.appendChild(link); body.appendChild(btn);
         card.appendChild(visual); card.appendChild(body);
         grid.appendChild(card);
         // Same gated drag-reveal as the featured cards.

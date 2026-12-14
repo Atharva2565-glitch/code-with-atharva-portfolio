@@ -1242,6 +1242,12 @@
         desc: "Free forever, no signup — CGPA & attendance calculators, a QR generator, a secure password generator, an EMI calculator and a word counter. Try the CGPA tab first.",
         hint: "LOAD THE EXAMPLE SUBJECTS TO SEE YOUR SGPA INSTANTLY.",
       },
+      runner: {
+        title: "Code Runner", icon: "\u2328",
+        url: "https://atharva2565-glitch.github.io/code-runner/",
+        desc: "Write and run JavaScript, Python and web pages right in your browser — free for every student, nothing to install. Try running the default code.",
+        hint: "PRESS RUN (OR CTRL+ENTER), THEN EDIT THE CODE AND RUN AGAIN.",
+      },
       tictactoe: {
         title: "Tic Tac Toe", icon: "\u274C",
         url: "https://atharva2565-glitch.github.io/Tic-Tac-Toe-Game/",

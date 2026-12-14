@@ -1299,6 +1299,12 @@
         desc: "Full-stack URL shortener (React + Express + MongoDB) with click analytics: custom aliases, QR codes, and per-link dashboards for clicks, devices and referrers — deployed live on Render.",
         hint: "SHORTEN ANY LINK (TRY A CUSTOM ALIAS), OPEN IT, THEN CHECK ITS ANALYTICS.",
       },
+      vibe: {
+        title: "VibeLab — Mood Music Synth", icon: "\u{1F3A7}",
+        url: "https://atharva2565-glitch.github.io/vibe-lab/",
+        desc: "A generative music synthesizer built with the WebAudio API: pick a mood (Calm, Focus, Happy, Sad, Energy), twist tempo, brightness and echo, and hear chords plus melody created live in your browser. Save your own vibes or copy a vibe link that encodes your exact settings.",
+        hint: "PICK A MOOD, PRESS PLAY, THEN TWIST THE SLIDERS WHILE IT PLAYS.",
+      },
       tictactoe: {
         title: "Tic Tac Toe", icon: "\u274C",
         url: "https://atharva2565-glitch.github.io/Tic-Tac-Toe-Game/",

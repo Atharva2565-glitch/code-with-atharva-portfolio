@@ -1248,6 +1248,12 @@
         desc: "Write and run JavaScript, Python and web pages right in your browser — free for every student, nothing to install. Try running the default code.",
         hint: "PRESS RUN (OR CTRL+ENTER), THEN EDIT THE CODE AND RUN AGAIN.",
       },
+      pdftools: {
+        title: "PDF Tools", icon: "\u{1F4C4}",
+        url: "https://atharva2565-glitch.github.io/pdf-tools/",
+        desc: "Free PDF utilities that never upload your files — merge PDFs, turn images into a PDF, split/extract pages, and compress. Everything runs in your browser.",
+        hint: "DROP TWO PDF FILES IN, REORDER, AND HIT MERGE.",
+      },
       tictactoe: {
         title: "Tic Tac Toe", icon: "\u274C",
         url: "https://atharva2565-glitch.github.io/Tic-Tac-Toe-Game/",

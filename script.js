@@ -1230,6 +1230,12 @@
         desc: "The future of ticketing, in 3D: orbit 12 Indian cricket stadiums, click a stand to fly into it, preview the view from your exact seat, and check out with QR tickets.",
         hint: "CLICK A STAND SECTION, PICK SEATS, THEN CHECK OUT.",
       },
+      quiz: {
+        title: "Quiz Rush", icon: "\u26A1",
+        url: "https://atharva2565-glitch.github.io/quiz-rush/",
+        desc: "A timed trivia rush — 6 categories, streak bonuses that snowball, 50-50 and +10-second lifelines, and a leaderboard chasing your name.",
+        hint: "PICK A CATEGORY AND ANSWER BEFORE THE BAR EMPTIES. KEYS 1-4 WORK TOO.",
+      },
       tictactoe: {
         title: "Tic Tac Toe", icon: "\u274C",
         url: "https://atharva2565-glitch.github.io/Tic-Tac-Toe-Game/",

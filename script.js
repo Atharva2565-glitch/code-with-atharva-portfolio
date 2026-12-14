@@ -1254,6 +1254,12 @@
         desc: "Free PDF utilities that never upload your files — merge PDFs, turn images into a PDF, split/extract pages, and compress. Everything runs in your browser.",
         hint: "DROP TWO PDF FILES IN, REORDER, AND HIT MERGE.",
       },
+      imagetools: {
+        title: "Image Tools", icon: "\u{1F5BC}",
+        url: "https://atharva2565-glitch.github.io/image-tools/",
+        desc: "Compress, resize and convert images in bulk — entirely in your browser. Drag in photos, shrink them, and download as a ZIP. Nothing is uploaded.",
+        hint: "LOAD SAMPLE IMAGES, PRESS PROCESS, THEN DOWNLOAD ALL (ZIP).",
+      },
       tictactoe: {
         title: "Tic Tac Toe", icon: "\u274C",
         url: "https://atharva2565-glitch.github.io/Tic-Tac-Toe-Game/",

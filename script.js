@@ -996,6 +996,7 @@
     // Deployed full-stack repos get a LIVE DEMO link on their auto card + modal.
     const LIVE_URLS = {
       "crud-auth-app": "https://crud-auth-app.onrender.com",
+      "url-shortener": "https://url-shortener-z4sg.onrender.com",
     };
     function buildDynamicCards(list) {
       if (!Array.isArray(list)) return;
@@ -1291,6 +1292,12 @@
         url: "https://realtime-chat-app-td7i.onrender.com/",
         desc: "Full-stack realtime chat (React + Express + Socket.io + MongoDB): rooms, live typing indicators, online users, and persistent message history — deployed live on Render.",
         hint: "PICK A NAME, JOIN #GENERAL, SEND A MESSAGE — OPEN IT IN TWO TABS TO SEE LIVE TYPING.",
+      },
+      shortener: {
+        title: "URL Shortener + Analytics", icon: "\u{1F517}",
+        url: "https://url-shortener-z4sg.onrender.com/",
+        desc: "Full-stack URL shortener (React + Express + MongoDB) with click analytics: custom aliases, QR codes, and per-link dashboards for clicks, devices and referrers — deployed live on Render.",
+        hint: "SHORTEN ANY LINK (TRY A CUSTOM ALIAS), OPEN IT, THEN CHECK ITS ANALYTICS.",
       },
       tictactoe: {
         title: "Tic Tac Toe", icon: "\u274C",

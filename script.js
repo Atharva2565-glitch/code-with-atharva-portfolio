@@ -1260,6 +1260,12 @@
         desc: "Compress, resize and convert images in bulk — entirely in your browser. Drag in photos, shrink them, and download as a ZIP. Nothing is uploaded.",
         hint: "LOAD SAMPLE IMAGES, PRESS PROCESS, THEN DOWNLOAD ALL (ZIP).",
       },
+      notes: {
+        title: "Study Notes Hub", icon: "\u{1F4D6}",
+        url: "https://atharva2565-glitch.github.io/study-notes-hub/",
+        desc: "Free BCA notes for C, Java, DBMS, OS, Networks and Python — searchable topics with code examples, favorites and reading progress. Try searching “factorial”.",
+        hint: "SEARCH A KEYWORD, OPEN A TOPIC, MARK IT DONE.",
+      },
       tictactoe: {
         title: "Tic Tac Toe", icon: "\u274C",
         url: "https://atharva2565-glitch.github.io/Tic-Tac-Toe-Game/",

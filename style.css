@@ -643,3 +643,99 @@ body.agents-off .agents-toggle{background:#2c2c2c;color:#9a958c}
   .preloader{display:none}
   .agents-layer{display:none}
 }
+
+/* ---------- mobile overhaul (appended last so it wins over earlier
+   base rules; desktop layout above 760px is untouched) ---------- */
+@media (max-width:760px){
+  html{scroll-padding-top:72px;-webkit-text-size-adjust:100%;overflow-x:hidden;overflow-x:clip}
+  h2{font-size:clamp(38px,11vw,54px)}
+  .track-title{font-size:clamp(40px,12vw,56px)}
+  .big-title{font-size:clamp(40px,11.5vw,56px)}
+  .track-big{font-size:clamp(84px,25vw,120px)}
+  .section-head{margin-bottom:36px}
+  .head-stats{gap:24px;flex-wrap:wrap}
+  .head-stats b{font-size:28px}
+
+  /* hero: type that actually fits, portrait anchored right, stats clear of the widget */
+  .hero{min-height:0;padding:28px 5vw 128px}
+  .hero-giant{top:22px;font-size:16.5vw}
+  .hero-copy{margin-top:20vw;max-width:100%}
+  .hero-name{font-size:clamp(42px,12.5vw,60px)}
+  .hero-role{font-size:clamp(20px,6vw,28px)}
+  .hero-bio{font-size:15px}
+  .hero-actions{gap:10px}
+  .hero-actions .btn-primary,.hero-actions .btn-ghost{flex:1 1 140px;text-align:center;padding:15px 12px}
+  .hero-portrait{left:auto;right:-6vw;width:62vw;margin:0;bottom:86px;opacity:.5}
+  .hero-stats{left:5vw;right:auto;bottom:26px;top:auto;gap:20px;flex-wrap:wrap}
+  .hero-stat b{font-size:30px}
+
+  /* agents: calmer on touch screens — no glow, only 2 cursors, smaller labels */
+  .cursor-glow{display:none}
+  .agent-cursor:nth-child(n+3){display:none}
+  .cursor-label{font-size:8px;padding:3px 6px;left:9px;top:11px}
+  .agents-widget{
+    left:auto;right:12px;transform:none;
+    bottom:calc(10px + env(safe-area-inset-bottom,0px));
+    gap:8px;padding:6px 7px 6px 12px;
+  }
+  .agents-state,.agents-divider,.agents-live{display:none}
+  .agents-layer{overflow:hidden}
+  .agents-toggle{min-height:36px;padding:8px 13px}
+
+  /* reveals: no blur on mobile (text stays readable), snappier drag */
+  .reveal{filter:none;transform:translateY(14px)}
+  .reveal-box.anim{transition:top .35s cubic-bezier(.2,.8,.2,1),left .35s cubic-bezier(.2,.8,.2,1),width .35s cubic-bezier(.2,.8,.2,1),height .35s cubic-bezier(.2,.8,.2,1),opacity .2s}
+
+  /* touch targets + wrapping */
+  .demo-bar-btn{min-height:40px;display:inline-flex;align-items:center}
+  .case-btn{min-height:40px;margin-left:0;margin-top:14px}
+  .project-link{display:inline-block;padding:8px 0}
+  .nav a{min-height:44px;display:flex;align-items:center}
+
+  /* demo tabs: one swipeable row instead of ~10 wrapped rows */
+  .demo-tabs{
+    flex-wrap:nowrap;overflow-x:auto;
+    padding:2px 2px 10px;
+    scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  }
+  .demo-tabs::-webkit-scrollbar{display:none}
+  .demo-tab{flex:0 0 auto;min-height:44px}
+  .demo-screen{height:62vh;min-height:440px}
+  .demo-bar{padding:10px 12px;gap:10px}
+
+  /* sections: tighter rhythm, readable rows */
+  .work{padding-top:76px;padding-bottom:80px}
+  .play{padding-bottom:80px}
+  .track{padding-bottom:80px}
+  .about{padding-bottom:80px}
+  .project-visual{height:120px}
+  .project-body{padding:22px 20px 26px}
+  .track-grid,.about-grid,.contact-grid{gap:40px}
+  .track-row{flex-direction:column;align-items:flex-start;gap:8px}
+  .track-row:hover{padding-left:4px}
+  .about-grid{margin-top:40px}
+  .quote-card{padding:26px 22px}
+
+  /* contact: 16px inputs stop iOS focus-zoom; full-width submit */
+  .contact{padding-top:70px}
+  .contact-form{max-width:none}
+  .contact-form input,.contact-form textarea{font-size:16px;padding:14px}
+  .contact-form button{align-self:stretch;min-height:48px}
+
+  /* modal fits small screens comfortably */
+  .modal-overlay{padding:12px}
+  .modal-close{width:44px;height:44px}
+  .modal-body{padding:22px 20px 26px}
+  .footer{padding-bottom:84px}
+}
+
+@media (max-width:480px){
+  .hero-giant{font-size:15.5vw}
+  .hero-name{font-size:clamp(40px,12vw,52px)}
+  .hero-stats{gap:16px}
+  .hero-stat b{font-size:26px}
+  h2{font-size:clamp(34px,10.5vw,44px)}
+  .track-big{font-size:clamp(72px,24vw,96px)}
+  .demo-screen{height:58vh;min-height:400px}
+  .score-box{min-width:0}
+}

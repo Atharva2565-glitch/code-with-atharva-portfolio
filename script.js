@@ -1305,6 +1305,12 @@
         desc: "A generative music synthesizer built with the WebAudio API: pick a mood (Calm, Focus, Happy, Sad, Energy), twist tempo, brightness and echo, and hear chords plus melody created live in your browser. Save your own vibes or copy a vibe link that encodes your exact settings.",
         hint: "PICK A MOOD, PRESS PLAY, THEN TWIST THE SLIDERS WHILE IT PLAYS.",
       },
+      fruit: {
+        title: "Fruit Ninja Clone", icon: "\u{1F349}",
+        url: "https://atharva2565-glitch.github.io/fruit-ninja-clone/",
+        desc: "A fan-made Fruit Ninja clone built from scratch: swipe (mouse or finger) to slice flying watermelons, oranges and golden apples, dodge bombs, chain 3+ fruit in one swipe for combo bonuses — with canvas physics, flying halves, juice particles and synthesized slice/bomb sounds.",
+        hint: "DRAG ACROSS THE FRUIT TO SLICE IT — AVOID THE BOMBS, 3 LIVES ONLY.",
+      },
       tictactoe: {
         title: "Tic Tac Toe", icon: "\u274C",
         url: "https://atharva2565-glitch.github.io/Tic-Tac-Toe-Game/",

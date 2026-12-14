@@ -1125,9 +1125,10 @@
       title: "MERN Student App",
       tag: "03 / FULL-STACK APPLICATION",
       desc: "A full-stack student manager: React dashboard on the front, Express API in the middle, MongoDB storing the records — rebuilt with stats cards, search/filter/sort, CSV export and a production deploy blueprint.",
-      points: ["Full CRUD — add, edit & delete students in React modals", "Dashboard stats, live search, course filter and CSV export", "Production server: /health endpoint, env-based config, one-service Render deploy"],
+      points: ["Full CRUD — add, edit & delete students in React modals", "Dashboard stats, live search, course filter and CSV export", "Deployed live on Render — try it with the button below"],
       tech: ["REACT", "NODE.JS", "EXPRESS", "MONGODB"],
       link: "https://github.com/Atharva2565-glitch/mern-student-app",
+      liveUrl: "https://mern-student-app-1.onrender.com",
     },
     {
       title: "Expense Tracker",
@@ -1153,7 +1154,9 @@
     document.getElementById("modalDesc").textContent = d.desc;
     document.getElementById("modalPoints").innerHTML = d.points.map((p) => "<li>" + p + "</li>").join("");
     document.getElementById("modalTags").innerHTML = d.tech.map((t) => "<span>" + t + "</span>").join("");
-    document.getElementById("modalLink").href = d.link;
+    const modalLink = document.getElementById("modalLink");
+    modalLink.href = d.liveUrl || d.link;
+    modalLink.textContent = d.liveUrl ? "TRY THE LIVE DEMO ↗" : "VIEW ON GITHUB ↗";
     modal.classList.add("open");
     modal.setAttribute("aria-hidden", "false");
     document.body.style.overflow = "hidden";

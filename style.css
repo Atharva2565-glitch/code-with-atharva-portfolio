@@ -333,6 +333,9 @@ body.agents-off .agents-toggle{background:#2c2c2c;color:#9a958c}
 .project-tags span{font-size:8px;letter-spacing:.1em;border:1px solid #3d3a34;color:#cfccc3;padding:7px 10px;border-radius:3px}
 .project-link{font-size:10px;letter-spacing:.14em;color:var(--orange);border-bottom:1px solid rgba(240,75,34,.4);padding-bottom:6px}
 .project-link:hover{color:var(--orange-2)}
+.project-link.live-link{color:#7ee2a8;border-bottom-color:rgba(126,226,168,.5)}
+.project-link.live-link:hover{color:#a7f3c9}
+.project-body .project-link + .project-link{margin-left:18px}
 .all-projects{margin-top:44px;font-size:10px;letter-spacing:.14em;color:var(--muted);text-align:center}
 .all-projects a{color:var(--ink);border-bottom:1px solid var(--orange);padding-bottom:4px}
 .all-projects a:hover{color:var(--orange)}

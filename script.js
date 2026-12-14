@@ -1311,6 +1311,12 @@
         desc: "A fan-made Fruit Ninja clone built from scratch: swipe (mouse or finger) to slice flying watermelons, oranges and golden apples, dodge bombs, chain 3+ fruit in one swipe for combo bonuses — with canvas physics, flying halves, juice particles and synthesized slice/bomb sounds.",
         hint: "DRAG ACROSS THE FRUIT TO SLICE IT — AVOID THE BOMBS, 3 LIVES ONLY.",
       },
+      recall: {
+        title: "RecallLab — Spaced Repetition", icon: "\u{1F9E0}",
+        url: "https://atharva2565-glitch.github.io/recall-lab/",
+        desc: "A spaced-repetition flashcard trainer with a real SM-2 scheduler: build decks, study only what's due, grade Again/Hard/Good/Easy and let the app bring each card back right before you'd forget it. Includes a DSA Patterns starter deck linked to real practice problems, streaks, stats, and JSON import/export — all private in your browser.",
+        hint: "START A SESSION, FLIP A CARD, GRADE YOURSELF HONESTLY.",
+      },
       tictactoe: {
         title: "Tic Tac Toe", icon: "\u274C",
         url: "https://atharva2565-glitch.github.io/Tic-Tac-Toe-Game/",

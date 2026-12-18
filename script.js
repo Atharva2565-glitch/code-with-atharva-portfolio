@@ -1311,6 +1311,12 @@
         desc: "A fan-made Fruit Ninja clone built from scratch: swipe (mouse or finger) to slice flying watermelons, oranges and golden apples, dodge bombs, chain 3+ fruit in one swipe for combo bonuses — with canvas physics, flying halves, juice particles and synthesized slice/bomb sounds.",
         hint: "DRAG ACROSS THE FRUIT TO SLICE IT — AVOID THE BOMBS, 3 LIVES ONLY.",
       },
+      khazana: {
+        title: "CodeKhazana — Copy. Paste. Ship.", icon: "\u{1F48E}",
+        url: "https://atharva2565-glitch.github.io/codekhazana/",
+        desc: "A treasure vault of tested, copy-paste code for developers: login & register pages, dashboards, navbars, forms, components and full Express/JWT/MongoDB backend starters — each with a live preview, one-click copy and ZIP download.",
+        hint: "OPEN A LOGIN PAGE, CHECK THE LIVE PREVIEW, THEN COPY THE CODE.",
+      },
       recall: {
         title: "RecallLab — Spaced Repetition", icon: "\u{1F9E0}",
         url: "https://atharva2565-glitch.github.io/recall-lab/",
